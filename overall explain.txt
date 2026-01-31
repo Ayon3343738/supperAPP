@@ -1,0 +1,61 @@
+What kind of project is this?
+🧩 Micro-App / Super App Platform
+
+One main container app
+
+Downloads & runs multiple micro-apps inside it
+
+Similar idea to WeChat / Alipay / Grab
+
+Front end
+
+Main things this app does
+📱 App Shell
+
+Splash screen, theme, orientation
+
+Authentication & app initialization
+
+🏬 App Store (Micro-App Store)
+
+Browse micro-apps
+
+Download / remove apps
+
+Queue-based downloads
+
+📰 Content Hub
+
+News, events, banners
+
+Discovery / Feed screen
+
+🔐 Authentication
+
+Sign-in required for protected features
+
+Token management & logout
+
+🔔 Push Notifications
+
+FCM handling
+
+Logout on token expiry
+
+🔄 Updates & Version Control
+
+Forces app update when required
+
+📊 Analytics
+ 
+Tracks active screens
+
+Tech stack (simple)
+
+React Native + Expo
+
+Redux (state management)
+
+Micro-frontend architecture
+
+Push notifications (FCM)
